@@ -1,0 +1,13 @@
+{"originalRecord":{"type":"access_log","timestamp":"2025-05-01T12:02:00Z","userId":" ","ip":"10.0.0.3"},"error":"Invalid or missing userId"}
+{"originalRecord":{"type":"access_log","timestamp":"2025-05-01T12:03:00Z","userId":"user-789","ip":"not-an-ip"},"error":"Invalid IP address: not-an-ip"}
+{"originalRecord":{"type":"access_log","userId":"user-000","ip":"192.168.0.4"},"error":"Missing timestamp"}
+{"originalRecord":{"type":"transaction","amount":0,"currency":"EUR","timestamp":"2025-05-01T12:11:00Z"},"error":"Invalid amount: 0"}
+{"originalRecord":{"type":"transaction","amount":"-100","currency":"usd","timestamp":"2025-05-01T12:12:00Z"},"error":"Invalid amount: -100"}
+{"originalRecord":{"type":"transaction","amount":"not-a-number","currency":"usd","timestamp":"2025-05-01T12:13:00Z"},"error":"Invalid amount: not-a-number"}
+{"originalRecord":{"type":"transaction","amount":"100.00","currency":"","timestamp":"2025-05-01T12:14:00Z"},"error":"Missing or empty currency"}
+{"originalRecord":{"type":"transaction","amount":"100.00","currency":"usd","timestamp":"not-a-date"},"error":"Invalid timestamp: not-a-date"}
+{"originalRecord":{"type":"transaction","amount":"100.00","currency":"usd"},"error":"Missing timestamp"}
+{"originalRecord":{"type":"system_error","timestamp":"2025-05-01T12:17:00Z","level":"fatal","message":"Unknown error"},"error":"Invalid error level: fatal. Must be one of: info, warning, critical"}
+{"originalRecord":{"type":"system_error","timestamp":"2025-05-01T12:18:00Z","level":"info","message":" "},"error":"Empty message after trimming"}
+{"originalRecord":{"type":"system_error","level":"info","message":"No timestamp"},"error":"Missing timestamp"}
+{"originalRecord":{"type":"system_error","timestamp":"2025-05-01T12:20:00Z","level":"info"},"error":"Missing message field"}
